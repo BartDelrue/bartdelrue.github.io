@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Workshop Webmention - VOORNAAM</title>
+  <link rel="stylesheet" href="styles/styles.css">
+  <!-- Endpoint: hier mogen anderen webmentions naartoe sturen -->
+  <link rel="webmention" href="#">
+</head>
+<body>
+  <div class="container">
+
+    <h1>Hallo, ik ben VOORNAAM</h1>
+    <p>Dit is mijn gekke pagina</p>
+
+      <article class="h-entry">
+          <a href="https://ctrlaltdelrue.be" class="p-author h-card">Bart</a>
+          <p>antwoord op <a href="https://workshop/mrlodens.dev/">de muur</a></p>
+
+          <div class="e-content">mijn mention, maar ik zoek nog de post</div>
+      </article>
+    <!-- Hier verschijnen de webmentions die anderen naar deze pagina sturen -->
+    <div id="webmentions"></div>
+  </div>
+  <script src="https://webmention.mrlodens.dev/embed.js" defer></script>
+</body>
+</html>
