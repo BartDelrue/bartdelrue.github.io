@@ -10,17 +10,17 @@ const source = ref('')
 
 onMounted(async () => {
   try {
-    const data = await $fetch<{ mentions?: number }>(webmentionEndpoint, {
+    const data = await $fetch<unknown[]>(`${webmentionEndpoint}/get`, {
       query: { target: target.value },
     })
-    if (data?.mentions) mentions.value = data.mentions
+    if (data?.length) mentions.value = data.length
   } catch {
   }
 })
 
 async function send() {
   try {
-    await $fetch(webmentionEndpoint, {
+    await $fetch(`${webmentionEndpoint}/receive`, {
       method: 'POST',
       headers: { 'content-type': 'application/x-www-form-urlencoded' },
       body: new URLSearchParams({ source: source.value, target: target.value }).toString(),

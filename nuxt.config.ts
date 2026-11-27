@@ -18,8 +18,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       siteUrl: 'https://ctrlaltdelrue.be',
-      webmentionEndpoint:
-        'https://bartdelrue-deno-webmen-35.deno.dev/?key=8856d829e81e47138d093fe44356659a4e4c00d1760239cbb556b6d5d27eb6ec',
+      webmentionEndpoint: 'https://webmentions.ctrlaltdelrue.be',
     },
   },
 
@@ -55,7 +54,7 @@ export default defineNuxtConfig({
         { rel: 'me', href: 'https://github.com/BartDelrue' },
         {
           rel: 'webmention',
-          href: 'https://bartdelrue-deno-webmen-35.deno.dev/?key=8856d829e81e47138d093fe44356659a4e4c00d1760239cbb556b6d5d27eb6ec',
+          href: 'https://webmentions.ctrlaltdelrue.be/receive',
         },
         {
           rel: 'alternate',
