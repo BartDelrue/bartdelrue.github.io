@@ -12,16 +12,16 @@
     "typecheck": "nuxt typecheck"
   },
   "dependencies": {
-    "@nuxt/content": "^3.7.1",
-    "nuxt": "^4.6.4",
-    "vue": "^3.5.22",
-    "vue-router": "^4.5.1"
+    "@nuxt/content": "^3.17.0",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.5"
   },
   "engines": {
     "node": ">=22.5.0"
   },
   "devDependencies": {
     "@nuxt/fonts": "^0.14.0",
-    "vue-tsc": "^3.3.11"
+    "vue-tsc": "^3.4.1"
   }
 }
